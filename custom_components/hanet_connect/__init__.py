@@ -43,6 +43,7 @@ from .const import (
     PLATFORMS,
 )
 from .coordinator import HanetCoordinator
+from .license_config import LICENSE_PORTAL_URL
 from .license_manager import HanetLicenseManager, HanetLicenseUnavailableError
 from .panel import async_register_panel
 
@@ -500,7 +501,7 @@ def _show_license_notification(
         (
             "HANET Connect chưa có giấy phép hợp lệ. Mở Cài đặt > Thiết bị & "
             "dịch vụ > HANET Connect > Cấu hình để nhập License Key từ "
-            "https://hanet-license-admin-vercel.vercel.app. "
+            f"{LICENSE_PORTAL_URL}. "
             f"Mã cài đặt: {err.activation_code}. Trạng thái: {err.code}."
         ),
         title="Kích hoạt HANET Connect",

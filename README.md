@@ -11,8 +11,12 @@ Custom integration giúp kết nối tài khoản và camera HANET với Home As
 - **Báo lỗi:** [GitHub Issues](https://github.com/trankhanhduy2929-beep/camera-hanet-connect-home-assistant/issues)
 
 > Addon và custom integration cùng dùng License Center PayOS tại
-> `https://hanet-license-admin-vercel.vercel.app`. Một key có một slot addon và
+> `https://dkore.vndns.io.vn/hanetconnect`. Một key có một slot addon và
 > một slot custom component, cùng thời hạn và trạng thái.
+>
+> API xác minh license vẫn chạy tại
+> `https://hanet-license-admin-vercel.vercel.app` để giữ tương thích chữ ký và
+> dữ liệu license hiện có; người dùng chỉ mở License Center mới.
 
 ## Yêu cầu
 
@@ -116,17 +120,17 @@ integration. Người dùng không cần tải, nhập hoặc chép thêm file s
 
 ### License Center cho addon và custom component
 
-Người dùng add-on `0.10.5` chỉ cần mở **HANET Connect**. Nếu chưa active, add-on
+Người dùng add-on `0.13.8` chỉ cần mở **HANET Connect**. Nếu chưa active, add-on
 tự đưa tới đúng trang activation đã gắn installation ID/public key; không cần nhập
 URL License Center trong Configuration:
 
 ```text
-https://hanet-license-admin-vercel.vercel.app
+https://dkore.vndns.io.vn/hanetconnect
 ```
 
 Portal hỗ trợ trial 1 ngày, gói 1 tháng `50.000đ`, gói vĩnh viễn `200.000đ`,
 PayOS VietQR, dashboard lịch sử và admin. Cùng một key dùng được cho một addon
-và một custom component. Add-on `0.10.5` luôn yêu cầu license trước dashboard/API
+và một custom component. Add-on `0.13.8` luôn yêu cầu license trước dashboard/API
 nghiệp vụ; portal URL, enforcement và cache offline được nhúng cố định.
 
 ## Sử dụng

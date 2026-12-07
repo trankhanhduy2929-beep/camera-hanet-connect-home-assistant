@@ -48,7 +48,7 @@ from .license import (
     license_portal_link,
     normalize_license_server_url,
 )
-from .license_config import DEFAULT_LICENSE_SERVER_URL
+from .license_config import DEFAULT_LICENSE_SERVER_URL, LICENSE_PORTAL_URL
 from .license_store import HanetLicenseStore, HanetStoredLicense
 
 _LOGGER = logging.getLogger(__name__)
@@ -192,7 +192,7 @@ class HanetConnectConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             errors=errors,
             description_placeholders={
                 "activation_code": identity.activation_code,
-                "portal_link": license_portal_link(DEFAULT_LICENSE_SERVER_URL, identity),
+                "portal_link": license_portal_link(LICENSE_PORTAL_URL, identity),
             },
         )
 
@@ -496,7 +496,7 @@ class HanetConnectOptionsFlow(config_entries.OptionsFlow):
             description_placeholders={
                 "activation_code": identity.activation_code,
                 "license_status": status,
-                "portal_link": license_portal_link(DEFAULT_LICENSE_SERVER_URL, identity),
+                "portal_link": license_portal_link(LICENSE_PORTAL_URL, identity),
             },
         )
 
